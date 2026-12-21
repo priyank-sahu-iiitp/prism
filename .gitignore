@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+*.dd
+*.img
+carved_*/
+
+*.egg-info/
+build/

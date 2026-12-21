@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "manifest_sha256": "3fef84c1370282b315ec9c6043e1d456d919daa998eb211e1192642c283b24b4",
+  "cluster": 512,
+  "target_chunks": [
+    1,
+    2,
+    4,
+    8,
+    120,
+    160,
+    200
+  ],
+  "min_idat_payload": 64,
+  "images": 700,
+  "sub_cluster_idat_by_target": {
+    "1": 0,
+    "2": 0,
+    "4": 0,
+    "8": 0,
+    "120": 10,
+    "160": 10,
+    "200": 10
+  },
+  "note": "sub_cluster_idat marks variants whose IDAT payload is smaller than one allocation unit; at that point chunk count stops being a proxy for anchor spacing, so these are reported separately or excluded rather than pooled"
+}

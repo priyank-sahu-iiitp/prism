@@ -1,0 +1,1149 @@
+{
+  "totals": {
+    "synthpng": {
+      "n": 1298,
+      "truths": 1996,
+      "complete": 1315,
+      "partial": 481,
+      "fp": 28,
+      "equiv": 1768,
+      "fail": 2,
+      "secs": 24845.492030699992
+    },
+    "hilgert": {
+      "n": 1299,
+      "truths": 1998,
+      "complete": 1315,
+      "partial": 0,
+      "fp": 532,
+      "equiv": 1315,
+      "fail": 1,
+      "secs": 9471.729317600015
+    },
+    "foremost": {
+      "n": 1300,
+      "truths": 2000,
+      "complete": 23,
+      "partial": 0,
+      "fp": 5,
+      "equiv": 23,
+      "fail": 0,
+      "secs": 442.1596772999528
+    },
+    "scalpel": {
+      "n": 1300,
+      "truths": 2000,
+      "complete": 100,
+      "partial": 0,
+      "fp": 1199,
+      "equiv": 100,
+      "fail": 0,
+      "secs": 854.458741999821
+    },
+    "photorec": {
+      "n": 1300,
+      "truths": 2000,
+      "complete": 131,
+      "partial": 0,
+      "fp": 6,
+      "equiv": 131,
+      "fail": 0,
+      "secs": 3060.8308152000445
+    }
+  },
+  "per_scenario": {
+    "2_files_intertwined": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 100,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 100
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 97,
+        "partial": 0,
+        "fp": 3,
+        "equiv": 97
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 100,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_2nd_missing_start_in_between_1st": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 49,
+        "partial": 0,
+        "fp": 1,
+        "equiv": 49
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_with_filler": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_missing_end": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 45,
+        "fp": 2,
+        "equiv": 45
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_non_sequential_a_c_b": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 41,
+        "partial": 7,
+        "fp": 0,
+        "equiv": 41
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 47,
+        "partial": 0,
+        "fp": 3,
+        "equiv": 47
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_non_sequential_c_b_a": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 37,
+        "partial": 11,
+        "fp": 0,
+        "equiv": 37
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "non_fragmented": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 12,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 12
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      }
+    },
+    "2_frags_1st_missing_end_2nd_missing_start_with_filler": {
+      "synthpng": {
+        "n": 48,
+        "truths": 96,
+        "complete": 0,
+        "partial": 45,
+        "fp": 2,
+        "equiv": 45
+      },
+      "hilgert": {
+        "n": 49,
+        "truths": 98,
+        "complete": 0,
+        "partial": 0,
+        "fp": 48,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 49,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_intertwined_2nd_end_missing": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 48,
+        "fp": 1,
+        "equiv": 98
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 100,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_missing_middle": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 46,
+        "fp": 4,
+        "equiv": 46
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "4_files_intertwined": {
+      "synthpng": {
+        "n": 50,
+        "truths": 200,
+        "complete": 200,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 200
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 200,
+        "complete": 192,
+        "partial": 0,
+        "fp": 8,
+        "equiv": 192
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 200,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 200,
+        "complete": 0,
+        "partial": 0,
+        "fp": 200,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 200,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_1st_missing_end_2nd_non_sequential": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 42,
+        "fp": 4,
+        "equiv": 92
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_missing_end": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 45,
+        "fp": 3,
+        "equiv": 45
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_missing_end_non_sequential": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 43,
+        "fp": 5,
+        "equiv": 43
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_non_sequential_b_c_a": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "4_frags_non_sequential_a_c_b_d": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 43,
+        "partial": 4,
+        "fp": 0,
+        "equiv": 43
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 43,
+        "partial": 0,
+        "fp": 7,
+        "equiv": 43
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 5,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 6,
+        "equiv": 0
+      }
+    },
+    "2_frags_intertwined_non_sequential": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 100,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 100
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 100,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 100
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_files_intertwined": {
+      "synthpng": {
+        "n": 50,
+        "truths": 150,
+        "complete": 150,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 150
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 150,
+        "complete": 147,
+        "partial": 0,
+        "fp": 3,
+        "equiv": 147
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 150,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 150,
+        "complete": 0,
+        "partial": 0,
+        "fp": 150,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 150,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_missing_middle_non_sequential": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 45,
+        "fp": 4,
+        "equiv": 45
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 49,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_non_sequential_c_a_b": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_1st_missing_end_with_filler": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 47,
+        "fp": 3,
+        "equiv": 97
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 100,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_non_sequential": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_with_filler": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 50,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 50
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 44,
+        "partial": 0,
+        "fp": 6,
+        "equiv": 44
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "2_frags_1st_missing_end_2nd_missing_start": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 47,
+        "fp": 0,
+        "equiv": 47
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "3_frags_non_sequential_b_a_c": {
+      "synthpng": {
+        "n": 50,
+        "truths": 50,
+        "complete": 44,
+        "partial": 6,
+        "fp": 0,
+        "equiv": 44
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 50,
+        "complete": 46,
+        "partial": 0,
+        "fp": 4,
+        "equiv": 46
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 0
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 50,
+        "complete": 0,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 0
+      }
+    },
+    "with_png_in_between": {
+      "synthpng": {
+        "n": 50,
+        "truths": 100,
+        "complete": 100,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 100
+      },
+      "hilgert": {
+        "n": 50,
+        "truths": 100,
+        "complete": 100,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 100
+      },
+      "foremost": {
+        "n": 50,
+        "truths": 100,
+        "complete": 11,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 11
+      },
+      "scalpel": {
+        "n": 50,
+        "truths": 100,
+        "complete": 50,
+        "partial": 0,
+        "fp": 50,
+        "equiv": 50
+      },
+      "photorec": {
+        "n": 50,
+        "truths": 100,
+        "complete": 81,
+        "partial": 0,
+        "fp": 0,
+        "equiv": 81
+      }
+    }
+  },
+  "scenarios": 26
+}

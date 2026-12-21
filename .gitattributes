@@ -1,0 +1,9 @@
+# The deposit manifest exists so a reviewer can run `sha256sum -c`. CRLF
+# leaves a stray carriage return on every filename and that command then
+# fails on all of them, so this file must never be line-ending converted.
+# The whole bundle, for a stronger reason: the deposit is an artefact whose
+# SHA-256 hashes are published. Any line-ending conversion on checkout
+# changes a file's bytes and therefore its hash, so the bundle committed
+# here would no longer be the bundle that was uploaded. Nothing in it may be
+# converted.
+deposit/** -text

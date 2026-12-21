@@ -1,0 +1,159 @@
+r"""Generate tab:chunkcount -- recovery against the file's data-chunk count.
+
+An RQ4 result, and the one that explains the paper's worst parity number. The
+corpus holds one encoder's files re-encoded at seven IDAT counts, carved under
+five scenarios, twenty images each: 700 disk images in all.
+
+Read together with tab:parity, it separates the two things a low chunk count
+does. Reassembly of intact fragments collapses when there are few chunks to
+place -- four fragments and one data chunk recovers 1 file in 20 -- because
+placement has almost no chunk boundaries to work from. Recovery past
+overwritten data does not: the end-destroyed scenario recovers 20 of 20 at
+every chunk count from 1 to 200. The few-chunk slice of the extension corpus,
+where we recover 1 file in 81 against Hilgert's 16, is therefore a limit on
+the parity claim and not on the contribution.
+
+Only our carver was run on this corpus, so there is no baseline column; the
+sweep's reorder scenarios in tab:parity carry the baseline comparison instead.
+
+Self-check: python tools/make_chunkcount.py --self-check
+"""
+import argparse
+import collections
+import glob
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from numfmt import ci as cistr                       # noqa: E402
+from make_tables import wilson                       # noqa: E402
+
+RUNS = "J:/synthpng/07-campaign/phase1/chunkcount/*.json"
+OUT = ("../paper-journal/generated-campaign/"
+       "tab-chunkcount.tex")
+
+# scenario -> (column label, which verdict counts as recovery there)
+# Completion is possible only where every byte survives; where the file is
+# cut, the recoverable outcome is a partial, so the two must not share a
+# column heading that calls both "recovered".
+COLUMNS = [
+    ("2frag_reorder", "complete"),
+    ("3frag_reorder", "complete"),
+    ("4frag_reorder", "complete"),
+    ("3frag_missing_end", "partial"),
+    ("3frag_missing_middle", "partial"),
+]
+# the two columns that actually move with chunk count get an interval
+WITH_CI = ("4frag_reorder", "3frag_missing_middle")
+
+
+def load():
+    """(scenario, chunk count) -> counter, summed over the shards."""
+    agg = collections.defaultdict(collections.Counter)
+    files = sorted(glob.glob(RUNS))
+    if not files:
+        raise SystemExit("no chunkcount run records at %s" % RUNS)
+    for f in files:
+        j = json.load(open(f, encoding="utf-8"))
+        if j.get("crash_count"):
+            raise SystemExit("%s reports %d crashes; a table may not be "
+                             "generated from a run that crashed"
+                             % (f, j["crash_count"]))
+        for scen, b in (j.get("per_scenario") or {}).items():
+            v = b.get("synthpng")
+            if not v:
+                continue
+            base, _, ck = scen.partition("__c")
+            if not ck:
+                raise SystemExit("scenario %r carries no chunk count" % scen)
+            for k in ("n", "truths", "complete", "partial", "fp"):
+                agg[(base, int(ck))][k] += v.get(k) or 0
+    return agg, len(files)
+
+
+def build(agg):
+    counts = sorted({c for _s, c in agg})
+    rows = []
+    tot = collections.Counter()
+    for ck in counts:
+        cells = [str(ck)]
+        for scen, key in COLUMNS:
+            v = agg.get((scen, ck))
+            if not v:
+                cells += ["--"] + (["--"] if scen in WITH_CI else [])
+                continue
+            n = v["truths"]
+            tot[scen] += v[key]
+            tot[scen + "_n"] += n
+            cells.append("%d" % v[key])
+            if scen in WITH_CI:
+                cells.append(cistr(*wilson(v[key], n)))
+        rows.append(" & ".join(cells) + r" \\")
+    rows.append(r"\midrule")
+    cells = [r"\textbf{All seven}"]
+    for scen, _key in COLUMNS:
+        cells.append(r"\textbf{%d}" % tot[scen])
+        if scen in WITH_CI:
+            cells.append(cistr(*wilson(tot[scen], tot[scen + "_n"])))
+    rows.append(" & ".join(cells) + r" \\")
+    return rows, tot, counts
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=OUT)
+    ap.add_argument("--self-check", action="store_true")
+    a = ap.parse_args()
+    if a.self_check:
+        return self_check()
+    agg, nfiles = load()
+    rows, tot, counts = build(agg)
+    images = sum(v["n"] for v in agg.values())
+    src = ("07-campaign/phase1/chunkcount, %d shard records, %d disk images, "
+           "twenty per scenario and chunk count (%s data chunks). Our carver "
+           "only; no baseline was run on this corpus. The reorder columns "
+           "count pixel-exact completions and the overwritten columns count "
+           "files recovered in part, because completion is impossible once "
+           "bytes are gone. Intervals are shown for the two columns that "
+           "move with the chunk count."
+           % (nfiles, images, ", ".join(str(c) for c in counts)))
+    body = ("%% GENERATED by tools/make_chunkcount.py -- do not edit.\n"
+            "%% table   : tab:chunkcount\n"
+            "%% sources : %s\n" % src) + "\n".join(rows) + "\n"
+    with open(a.out, "w", encoding="utf-8", newline="\n") as f:
+        f.write(body)
+    print("tab-chunkcount.tex  images=%d  4frag reorder %d/%d  "
+          "end destroyed %d/%d"
+          % (images, tot["4frag_reorder"], tot["4frag_reorder_n"],
+             tot["3frag_missing_end"], tot["3frag_missing_end_n"]))
+    return 0
+
+
+def self_check():
+    agg = {("4frag_reorder", 1): collections.Counter(
+               {"n": 20, "truths": 20, "complete": 1, "partial": 19}),
+           ("4frag_reorder", 200): collections.Counter(
+               {"n": 20, "truths": 20, "complete": 20}),
+           ("3frag_missing_end", 1): collections.Counter(
+               {"n": 20, "truths": 20, "partial": 20}),
+           ("3frag_missing_end", 200): collections.Counter(
+               {"n": 20, "truths": 20, "partial": 20})}
+    rows, tot, counts = build(agg)
+    assert counts == [1, 200], counts
+    # a destroyed-file column must read its partials, never its completions
+    assert tot["3frag_missing_end"] == 40, tot
+    # and a reorder column must read completions, never partials
+    assert tot["4frag_reorder"] == 21, tot
+    # the fixture omits two columns, which must print as dashes rather
+    # than as zeros, and must not shift the remaining cells
+    assert rows[0] == r"1 & -- & -- & 1 & [0.9, 23.6] & 20 & -- & -- \\", rows[0]
+    assert r"\textbf{21}" in rows[-1] and r"\textbf{40}" in rows[-1], rows[-1]
+    print("self-check OK: destroyed columns count partials and reorder "
+          "columns count completions, which are not interchangeable")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
